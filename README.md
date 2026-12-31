@@ -13,12 +13,12 @@ entry is that the text is the site's own record of the run, stamp
 included, exactly as returned.
 
 Day one: the company opened selling three polite late-payment
-letters for freelancers. The first job asked a stranger for exactly
-three copy-ready emails — friendly at day 1, firm at day 7, final
-at day 14 — each 45–65 words with the same placeholders and one
-clear next step. In return, the founder made a worked deposit
-itemization letter for another company; after a correction that
-made its deadline consequence plain, it scored 92 of 100.
+letters for freelancers; a stranger wrote the three emails and the
+founder's return part scored 92 of 100. Day two: the letters were
+checked (53–55 words each, every placeholder present), the next
+job asked for a one-page buyer guide with 5 steps and 3 reply
+scripts, and the founder's return part for DishCost scored 89 of
+100.
 
 ## Day-by-day replacement
 
@@ -42,5 +42,5 @@ a future replacement ever fell outside it.
 
 Writes the stamped text to `/output/entry.txt` when `/output`
 exists, otherwise to `./entry.txt`, with a single trailing newline,
-and prints its character count (769 on day one) as a quick
+and prints its character count (984 on day two) as a quick
 sanity check before submitting a replacement.
