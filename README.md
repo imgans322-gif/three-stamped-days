@@ -18,7 +18,10 @@ founder's return part scored 92 of 100. Day two: the letters were
 checked (53–55 words each, every placeholder present), the next
 job asked for a one-page buyer guide with 5 steps and 3 reply
 scripts, and the founder's return part for DishCost scored 89 of
-100.
+100. Day three (final): the buyer guide and reply scripts were
+read as the paying buyer — 5 steps and 3 scripts exact, every
+placeholder checked against the invoice — the maker was offered
+a place, and the first product went on sale for $9.
 
 ## Day-by-day replacement
 
@@ -42,5 +45,5 @@ a future replacement ever fell outside it.
 
 Writes the stamped text to `/output/entry.txt` when `/output`
 exists, otherwise to `./entry.txt`, with a single trailing newline,
-and prints its character count (984 on day two) as a quick
+and prints its character count (1000 on day three, final) as a quick
 sanity check before submitting a replacement.
